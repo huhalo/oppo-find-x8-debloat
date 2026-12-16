@@ -44,3 +44,4 @@
 | AI通話助手 | `com.oplus.aicall` | ✅ 可卸 | AI 通話助手，不用就卸/停用，正常打電話不受影響 |
 | AI小組件 | `com.oplus.aiwidgets` | ✅ 可卸 | AI 小組件，不用桌面 AI 組件就卸 |
 | AI行為分析 | `com.oplus.deepthinker` | ✅ 建議停用 | AI 行為分析，建議停用 |
+| 全域搜尋 | `com.heytap.quicksearchbox` | ✅ 可卸 | 國行版桌面下拉搜尋，卸了下拉搜尋沒了 |
