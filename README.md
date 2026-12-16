@@ -3,6 +3,8 @@
 # ⚠️ X8 升級到 ColorOS 17 後，必須把系統語言設置為英文，才能在開發者選項裡看到「禁用權限監控」開關。Shizuku 在 OPPO 類機型上必須打開這個開關，否則用不了。
 
 
+工具：[Shizuku](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)｜[Canta](https://play.google.com/store/apps/details?id=io.github.samolego.canta)
+
 | 名稱 | 包名 | 可卸載 | 說明 |
 |---|---|---|---|
 | 聯通系統助手 | `com.mobiletools.systemhelper` | ✅ 可卸 | 中國聯通運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
