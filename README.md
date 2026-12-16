@@ -5,25 +5,6 @@
 
 | 包名 | 可卸載 | 說明 |
 |---|---|---|
-| `com.tencent.soter.soterserver` | ❌ 別動 | 微信指紋支付靠它，卸了只能輸密碼 |
-| `com.android.vending` | ❌ 別動 | Google 商店，卸了商店就廢 |
-| `com.google.android.gms` | ❌ 別動 | Google Play 服務，卸了商店就廢 |
-| `com.google.android.gsf` | ❌ 別動 | Google 服務框架，卸了商店就廢 |
-| `com.heytap.htms` | ❌ 別動 | 雲控本體同時是賬號同步地基，整包卸會出問題 |
-| `com.oplus.customize.coreapp` | ❌ 別動 | 主題核心，卸了主題/壁紙/字體切換可能出問題 |
-| `com.oplus.metis` | ⚠️ 看功能 | 智慧決策服務，139 MB，拿了日曆/位置/電話/簡訊權限。不用小布指令就可以刪/凍；要用小布指令就別動（2026-12-16 實測：凍了小布指令報「支援服務版本過低」，恢復即好） |
-| `com.oplus.credential` | ⚠️ 先停用實測 | OPPO 通行密鑰提供方，疑似搶彈窗的那個。停用後測通行密鑰創建/登錄，正常就保持停用，彈窗就只剩 Google/Bitwarden |
-| `com.oplus.qualityprotect` | ⚠️ 先停用實測 | 用途不明，停用試兩天，後台殺應用/耗電異常就啟用回來 |
-| `com.mediatek.gbaservice` | ⚠️ 先停用實測 | 運營商網絡認證，停用後看通話上網 |
-| `com.coloros.lockassistant` | ⚠️ 先停用實測 | 鎖屏助手，停用後看鎖屏快捷/通知 |
-| `com.oplus.locationproxy` | ⚠️ 先停用實測 | 位置代理，停用後看地圖定位 |
-| `com.fido.asm` | ⚠️ 先停用實測 | 舊 FIDO 組件，停用後測通行密鑰登錄 |
-| `com.heytap.mcs` | ⚠️ 先留著 | 廠商推送通道。WhatsApp/Gmail 走 FCM 不受影響；微信/QQ/抖音被殺後可能收不到消息。廣告還多再卸試，不正常就恢復 |
-| `com.oplus.postmanservice` | ⚠️ 先留著 | 廠商推送通道，同上 |
-| `com.opos.ads` | 🔒 只能凍結 | 廣告服務本體，卸不掉。先在設定「增強服務」關「商業服務」，再凍結 |
-| `com.oplus.pay` | 🔒 只能凍結 | OPPO 安全支付，新加坡用不上，卸不掉就凍結 |
-| `com.oplus.olc` | 🔒 卸不掉 | 日誌服務，ColorOS 專門保護，Canta/Shizuku 卸不掉也停用不了；免 root 只有 Dhizuku 通道，不折騰就留著 |
-| `com.oplus.aiunit` | 🔒 只能凍結 | AI 服務引擎，小布 AI 底層單元，149 MB，被系統保護、停用按鈕灰的。用小布指令就留著 |
 | `com.oplus.statistics.rom` | ✅ 可卸 | 廣告遙測 |
 | `com.oplus.dmp` | ✅ 可卸 | 廣告遙測 |
 | `com.oplus.onetrace` | ✅ 可卸 | 用戶行為追蹤/遙測 |
@@ -55,22 +36,6 @@
 | `com.microsoftsdk.crossdeviceservicebroker` | ✅ 可卸 | Phone Link 組件，同上一起卸 |
 | `com.oplus.vip` | ✅ 可卸 | OPPO 會員/VIP 服務，不用就卸 |
 | `com.android.systemui.accessibility.accessibilitymenu` | ✅ 可卸 | 無障礙選單，不用無障礙功能就卸 |
-| `com.heytap.colorfulengine` | ⚠️ 看功能 | 多彩引擎，動態壁紙/手機精靈，不用就卸 |
-| `com.coloros.weather.service` | ⚠️ 看功能 | 系統天氣後台，不用系統天氣就跟天氣 App 一起卸，別只卸一個 |
-| `com.oplus.eyeprotect` | ⚠️ 看功能 | 護眼模式，用就留 |
-| `com.oplus.lfeh` | ⚠️ 看功能 | OPPO 耳機低延遲，普通藍牙不受影響 |
-| `com.oplus.ovoicemanager`（+ `.wakeup`） | ⚠️ 看功能 | 小布語音管理/喚醒。用小布指令就留著，不用就一起停用 |
-| `com.oplus.obrain` | ⚠️ 看功能 | 小布 AI 引擎。用小布指令就留著，不用 AI 功能就停用 |
-| `com.coloros.securityguard` | ⚠️ 看功能 | 親情守護，不用就卸 |
-| `com.coloros.scenemode` | ⚠️ 看功能 | 簡易模式（老年機大字體桌面），不用就卸 |
-| `com.oplus.sauhelper` | ⚠️ 看功能 | 系統升級提醒，凍結就不彈，仍可手動檢查更新 |
-| `com.oplus.powermonitor` | ⚠️ 看功能 | 電量監控，卸了耗電排行可能不準，電池/充電不受影響 |
-| `com.android.musicfx` | ⚠️ 看功能 | 系統均衡器，不用就卸 |
-| `com.android.theme.font.notoserifsource` | ⚠️ 看功能 | 思源宋體字體包，不用就卸 |
-| `com.android.systemui.overlay.fingerprint.anim.halo.press` | ⚠️ 看功能 | 指紋動畫樣式，卸了少一種樣式 |
-| `com.android.virtualization.terminal` | ⚠️ 看功能 | Android 自帶 Linux 終端，默認關閉；愛折騰可留著跑命令 |
 | `com.oplus.aicall` | ✅ 可卸 | AI 通話助手，不用就卸/停用，正常打電話不受影響 |
 | `com.oplus.aiwidgets` | ✅ 可卸 | AI 小組件，不用桌面 AI 組件就卸 |
-| `com.oplus.aiseal` | ⚠️ 看功能 | 意圖執行架構，AI Automate（一鍵執行）執行組件，60.7 MB。用小布指令先別凍，可逐個試凍、凍完測一次小布指令 |
 | `com.oplus.deepthinker` | ✅ 建議停用 | AI 行為分析，建議停用 |
-| `com.oplus.pantanal.ums` | ⚠️ 看功能 | 智慧建議服務（小布建議/流體雲卡片），303 MB，設置裡停用是灰的。用小布指令先別凍，可逐個試凍、凍完測一次小布指令 |
