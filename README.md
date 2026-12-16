@@ -40,3 +40,5 @@
 | AI小組件 | `com.oplus.aiwidgets` | ✅ 可卸 | AI 小組件，不用桌面 AI 組件就卸 |
 | AI行為分析 | `com.oplus.deepthinker` | ✅ 建議停用 | AI 行為分析，建議停用 |
 | 聯通系統助手 | `com.mobiletools.systemhelper` | ✅ 可卸 | 中國聯通運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
+| 移動註冊服務 | `com.coloros.regservice` | ✅ 可卸 | 中國移動運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
+| 電信自註冊 | `com.oppo.ctautoregist` | ✅ 可卸 | 中國電信運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
