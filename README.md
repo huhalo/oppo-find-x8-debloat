@@ -5,6 +5,9 @@
 
 | 名稱 | 包名 | 可卸載 | 說明 |
 |---|---|---|---|
+| 聯通系統助手 | `com.mobiletools.systemhelper` | ✅ 可卸 | 中國聯通運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
+| 移動註冊服務 | `com.coloros.regservice` | ✅ 可卸 | 中國移動運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
+| 電信自註冊 | `com.oppo.ctautoregist` | ✅ 可卸 | 中國電信運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
 | 系統統計 | `com.oplus.statistics.rom` | ✅ 可卸 | 廣告遙測 |
 | 數據平台 | `com.oplus.dmp` | ✅ 可卸 | 廣告遙測 |
 | 行為追蹤 | `com.oplus.onetrace` | ✅ 可卸 | 用戶行為追蹤/遙測 |
@@ -39,6 +42,3 @@
 | AI通話助手 | `com.oplus.aicall` | ✅ 可卸 | AI 通話助手，不用就卸/停用，正常打電話不受影響 |
 | AI小組件 | `com.oplus.aiwidgets` | ✅ 可卸 | AI 小組件，不用桌面 AI 組件就卸 |
 | AI行為分析 | `com.oplus.deepthinker` | ✅ 建議停用 | AI 行為分析，建議停用 |
-| 聯通系統助手 | `com.mobiletools.systemhelper` | ✅ 可卸 | 中國聯通運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
-| 移動註冊服務 | `com.coloros.regservice` | ✅ 可卸 | 中國移動運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
-| 電信自註冊 | `com.oppo.ctautoregist` | ✅ 可卸 | 中國電信運營商組件，向運營商登記手機信息，國行獨有，新加坡用不上 |
